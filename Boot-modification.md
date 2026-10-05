@@ -1,4 +1,3 @@
-# Boot modification
 This document is only for Leapster Explorer and LeapPad Explorer 1.  It does not apply to the LeapsterGS Explorer or the LeapPad Explorer 2.
 
 Shadow needs to be enabled for UART boot and NAND boot to work with the cartridge plugged in.  NOR boot will no longer function once this modification is performed. To make the device work without the cartridge, you should also change the boot mode resistors.
