@@ -4,8 +4,8 @@ Shadow needs to be enabled for UART boot and NAND boot to work with the cartridg
 
 ## Leapster Explorer
 
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/leapster_explorer_shadow.png" align="left" alt="Leapster Explorer shadow resistor">
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/leapster_explorer_nand_boot.png" align="right" alt="Leapster Explorer NAND boot resistor">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/doc/leapster_explorer_shadow.png" align="left" alt="Leapster Explorer shadow resistor">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/doc/leapster_explorer_nand_boot.png" align="right" alt="Leapster Explorer NAND boot resistor">
 
 **These instructions are not verified, beware.**
 
@@ -16,8 +16,8 @@ To enable NAND boot, you'll need to move another resistor.  Move R85 to R115's p
 
 ## LeapPad Explorer 1
 
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/leappad_explorer_1_shadow.png" align="left" alt="LeapPad Explorer 1 shadow resistor">
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/leappad_explorer_1_nand_boot.png" align="right" alt="LeapPad Explorer 1 shadow and NAND boot resistors">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/doc/leappad_explorer_1_shadow.png" align="left" alt="LeapPad Explorer 1 shadow resistor">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/doc/leappad_explorer_1_nand_boot.png" align="right" alt="LeapPad Explorer 1 shadow and NAND boot resistors">
 
 **These instructions are not verified, beware.**
 
