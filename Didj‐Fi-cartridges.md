@@ -1,8 +1,8 @@
 The Didj-Fi (pronounced digi-fi) is a set of cartridges with WiFi for Leapfrog devices. The design is open hardware and open source. You can find [[https://github.com/jkent/Didj-Fi|the source repository here]].
 
-## Didj-Fi
+## Didj-Fi USB
 
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_pcb_front.png" align="right" alt="Didj-Fi PCB Front">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/Didj-Fi USB/doc/pcb_front.png" align="right" alt="Didj-Fi USB PCB Front">
 
   * ESP-12F module
   * CH340E USB UART
@@ -22,7 +22,7 @@ Boot mode switch:
 
 ## Didj-Fi NAND
 
-<img src="https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_nand_pcb_front.png" align="right" alt="Didj-Fi NAND PCB Front">
+<img src="https://github.com/jkent/Didj-Fi/blob/master/Didj-Fi NAND/doc/pcb_front.png" align="right" alt="Didj-Fi NAND PCB Front">
 
   * ESP-12F module
   * Large block NAND
