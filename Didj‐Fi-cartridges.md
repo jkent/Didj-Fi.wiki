@@ -2,7 +2,7 @@ The Didj-Fi (pronounced digi-fi) is a set of cartridges with WiFi for Leapfrog d
 
 ## Didj-Fi
 
-![Didj-Fi PCB Font](https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_pcb_front.png)
+<img src="https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_pcb_front.png" align="right" alt="Didj-Fi PCB Front">
 
   * ESP-12F module
   * CH340E USB UART
@@ -18,11 +18,11 @@ Boot mode switch:
 |Clockwise        |None (RAM)    |
 
 **Note**: For the Leapster Explorer and LeapPad Explorer 1 you must [[make some modifications]] to the device for UART boot to work.
-<clear>
+<br clear="right">
 
 ## Didj-Fi NAND
 
-![Didj-Fi PCB Font](https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_nand_pcb_front.png)
+<img src="https://github.com/jkent/Didj-Fi/blob/master/images/didj-fi_nand_pcb_front.png" align="right" alt="Didj-Fi NAND PCB Front">
 
   * ESP-12F module
   * Large block NAND
@@ -42,3 +42,4 @@ Boot mode solder jumpers:
 |  X  |  1  |  1  |None (RAM)    |
 
 **Note**: For the Leapster Explorer and LeapPad Explorer 1 you must [[make some modifications]] to the device for UART and NAND boot modes to work.
+<br clear="right">
