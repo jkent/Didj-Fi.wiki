@@ -1,5 +1,3 @@
-# Didj-Fi Cartridges
-
 The Didj-Fi (pronounced digi-fi) is a set of cartridges with WiFi for Leapfrog devices. The design is open hardware and open source. You can find [[https://github.com/jkent/Didj-Fi|the source repository here]].
 
 ## Didj-Fi
